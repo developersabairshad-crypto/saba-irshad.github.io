@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Saba — Web Developer</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home">Portfolio<span class="accent"></span></a>
+      </div>
+
+      <nav id="nav" class="nav">
+        <ul>
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="menuBtn" class="menu-btn" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <h1>Hi, I'm <span class="accent">Saba</span></h1>
+        <p class="lead">I build modern, responsive websites focused on performance and clean UI — using HTML, CSS & JavaScript.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn">Hire Me</a>
+          <a href="#portfolio" class="btn btn-ghost">See My Work</a>
+        </div>
+        <br>
+
+        <div class="socials">
+      <a href="https://www.youtube.com/@SabaITExpert" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+      <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+      </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="C:\Users\as\Desktop\Html & Css practice\portfolio\img\WhatsApp Image 2025-08-13 at 07.35.57_55b3d91a.jpg" alt="Saba — Profile">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="C:\Users\as\Desktop\Html & Css practice\portfolio\img\WhatsApp Image 2025-08-13 at 07.35.57_55b3d91a.jpg" alt="About image">
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>I am a Web Developer specializing in creating clean, accessible, and responsive websites. I enjoy building fast user interfaces and solving layout challenges.</p>
+        <ul class="about-list">
+          <li><strong>Location:</strong> Pakistan</li>
+          <li><strong>Experience:</strong> Front-end & small full-stack projects</li>
+          <li><strong>Tools:</strong> VS Code, Chrome DevTools, Git</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section services">
+    <div class="container">
+      <h2 class="section-title">What I Do</h2>
+      <div class="cards">
+        <article class="card">
+          <i class="fas fa-code card-icon"></i>
+          <h3>Web Development</h3>
+          <p>Building modern websites with semantic HTML, maintainable CSS, and vanilla JavaScript or React when needed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">
+          <div class="skill-head"><span>HTML</span><span>95%</span></div>
+          <div class="skill-bar"><div style="width:95%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>CSS</span><span>90%</span></div>
+          <div class="skill-bar"><div style="width:90%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>JavaScript</span><span>75%</span></div>
+          <div class="skill-bar"><div style="width:75%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>React</span><span>70%</span></div>
+          <div class="skill-bar"><div style="width:70%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <h2 class="section-title">Portfolio</h2>
+
+      <div class="projects-grid">
+        <div class="project" data-title="Project One" data-img="https://via.placeholder.com/900x550" data-desc="A demo project built with HTML/CSS/JS.">
+          <img src="img/Screenshot 2025-06-02 184352.png" alt="Project 1">
+          <div class="project-meta">
+            <h3>Project 1</h3>
+            <button class="btn-sm view-btn">View</button>
+          </div>
+        </div>
+
+        <div class="project" data-title="Project Two" data-img="C:\Users\as\Desktop\fatima\video\anaya" data-desc="Another portfolio project showing layout skills.">
+          <img src="img/Capture.JPG" alt="Project 2">
+          <div class="project-meta">
+            <h3>Project 2</h3>
+            <button class="btn-sm view-btn">View</button>
+          </div>
+        </div>
+
+        <div class="project" data-title="Project Three" data-img="img/Capture.JPG" data-desc="Project with embedded video demo.">
+          <img src="img/Capture.JPG" alt="Project 3">
+          <div class="project-meta">
+            <h3>Project 3</h3>
+            <button class="btn-sm view-btn">View</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-embed" style="margin-top:30px;">
+        <h3>Video Demo</h3>
+        <!-- The video you shared -->
+        <div class="video-wrap">
+          <iframe src="video/WhatsApp Video 2026-01-13 at 7.30.36 PM.mp4" title="Full Personal Portfolio Website" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section contact">
+    <div class="container contact-grid">
+      <div>
+        <h2 class="section-title">Contact</h2>
+        <p>Want to work together? Send a message.</p>
+
+        <div class="contact-info">
+          <p><i class="fas fa-envelope"></i> <strong>Email:</strong> Sabaitexpert.com</p>
+          <p><i class="fas fa-phone"></i> <strong>Phone:</strong> +92 3350759600</p>
+        </div>
+      </div>
+
+      <form id="contactForm" class="contact-form">
+        <input name="name" placeholder="Your name" required>
+        <input name="email" type="email" placeholder="Your email" required>
+        <textarea name="message" rows="6" placeholder="Your message" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formMsg" class="form-msg" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Saba — Web Development</p>
+    </div>
+  </footer>
+
+  <!-- Project Modal -->
+  <div id="projModal" class="modal" aria-hidden="true">
+    <div class="modal-inner">
+      <button id="modalClose" class="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-content">
+        <img id="modalImg" src="" alt="">
+        <div class="modal-text">
+          <h3 id="modalTitle"></h3>
+          <p id="modalDesc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
